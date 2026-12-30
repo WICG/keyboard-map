@@ -32,16 +32,16 @@ urlPrefix: http://www.w3.org/TR/uievents-key/#; type: dfn; spec: uievents-key;
 	text: key attribute value
 urlPrefix: http://www.w3.org/TR/uievents-code/#; type: dfn; spec: uievents-code;
 	text: writing system keys
-urlPrefix: http://www.w3.org/TR/uievents-code/#code-; type: dfn; spec: uievents-code;
-	text: Quote
+urlPrefix: https://www.w3.org/TR/uievents-code/#; type: dfn; spec: uievents-code;
+	text: Quote; url: code-Quote
 </pre>
 
 <pre class="link-defaults">
 spec:dom; type:attribute; for:Event; text:bubbles
 spec:dom; type:attribute; for:Event; text:cancelable
 spec:dom; type:attribute; for:Event; text:type
-spec:keyboard-lock-1; type:interface; text:Keyboard
-spec:keyboard-lock-1; type:attribute; text:keyboard
+spec:keyboard-lock; type:interface; text:Keyboard
+spec:keyboard-lock; type:attribute; text:keyboard
 </pre>
 
 <h2 id="introduction">Introduction</h2>
@@ -221,7 +221,7 @@ spec:keyboard-lock-1; type:attribute; text:keyboard
 
 <h2 id="keyboard-events">Keyboard Events</h2>
 
-	<h3 id="layoutchange-event">The <dfn export>layoutchange</dfn> Event</h2>
+	<h3 id="layoutchange-event">The <dfn export>layoutchange</dfn> Event</h3>
 	
 		When the user agent detects that the current keyboard layout has changed, then
 		it MUST [=fire a layoutchange event=]. The exact timing of a layout change depends
